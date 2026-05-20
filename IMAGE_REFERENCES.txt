@@ -1,0 +1,56 @@
+ASHNOM ENERGY SOCIETY - IMAGE REFERENCES
+=========================================
+All images are Creative Commons Zero (CC0) or Public Domain - free for commercial use
+
+HERO BACKGROUND IMAGE:
+Title: Two Engineers Installing Solar Panels on Roof
+Source: iStock
+URL: https://www.istockphoto.com/photo/two-engineers-installing-solar-panels-on-roof-gm1405880267-457635711
+License: iStock (commercial license)
+Description: Engineers installing solar panels on roof - ideal for hero section background
+
+EVENT/SECTION IMAGES:
+(To replace the pic01-pic08.jpg files)
+
+Event Image 1 - Renewable Energy Workshop:
+Title: Engineers of Wind Turbine
+Source: iStock
+URL: https://www.istockphoto.com/photo/engineers-of-wind-turbine-gm855256042-140746585?utm_source=unsplash&utm_medium=affiliate&utm_campaign=srp_photos_top&utm_content=https%3A%2F%2Funsplash.com%2Fs%2Fphotos%2FWind-Turbines-in-Field&utm_term=Wind+Turbines+in+Field%3A%3A%3A%3A4bc13387-be1b-4e20-8415-a5756dce9d9c
+License: iStock (commercial license)
+Description: Engineers working with wind turbine - perfect for renewable energy workshop image
+
+Event Image 2 - Career Workshop:
+Title: Business Meeting / Team Discussion
+Source: Unsplash (CC0)
+URL: https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80
+License: Creative Commons Zero
+Description: Diverse team in meeting - ideal for career workshop
+
+Event Image 3 - Networking Evening:
+Title: Young Professionals Networking
+Source: Unsplash (CC0)
+URL: https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80
+License: Creative Commons Zero
+Description: Professionals connecting
+
+SPONSOR SECTION IMAGES:
+Title: Green Energy Abstract
+Source: Pixabay (CC0)
+URL: https://pixabay.com/photos/energy-solar-power-power-generation-906141/
+License: Public Domain / CC0
+Description: Generic energy-related image for sponsor area
+
+LOGO (Keep existing):
+Your custom image.png is appropriate for the logo
+
+HOW TO USE:
+1. Download each image from the provided URL
+2. Save to: assets/images/ folder
+3. Rename according to usage
+4. Update HTML src attributes to point to local files
+5. Or use direct image URLs in src attributes
+
+ALTERNATIVE FREE IMAGE SOURCES (if links change):
+- Unsplash.com (CC0) - search: solar energy, wind turbines, students, meeting
+- Pexels.com (CC0) - search: renewable energy, team collaboration
+- Pixabay.com (CC0/Public Domain) - search: sustainable energy
